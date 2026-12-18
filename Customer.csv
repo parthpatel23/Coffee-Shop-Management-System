@@ -1,0 +1,15 @@
+CustomerID,CustomerName,CustomerPhoneNumber,Item,Short,Tall,Grande,Venti,Solo,Doppio
+1,Aarav Shah,9000000001,Cold Brew Black,1,1,1,1,1,1
+2,Diya Mehta,9000000002,Flat White,2,0,0,0,1,0
+3,Kabir Rao,9000000003,Caramel Macchiato,2,1,0,0,1,0
+4,Ananya Iyer,9000000004,Double Chocolate Chip (COFFEE-FREE),1,0,1,0,1,0
+5,Rohan Desai,9000000005,Cappuccino,1,1,0,0,0,0
+6,Meera Nair,9000000006,Signature Hot Chocolate,1,0,1,0,0,1
+7,Vivaan Joshi,9000000007,Caramel Praline Latte,1,2,3,2,4,2
+8,Isha Kapoor,9000000008,Green Tea Cream (COFFEE-FREE),0,1,1,0,0,0
+9,Arjun Malhotra,9000000009,Espresso Macchiato,0,1,0,0,0,0
+10,Sara Khan,9000000010,Coffee,1,1,1,1,1,1
+11,Aarav Shah,9000000011,Espresso,1,0,0,0,1,0
+12,Nisha Verma,9000000012,Mocha,0,0,1,0,0,0
+13,Kunal Bose,9000000013,Caffè Americano,1,0,0,0,1,1
+14,Tara Singh,9000000014,Double Chocolate Chip (COFFEE-FREE),1,2,5,0,1,0
